@@ -10,7 +10,7 @@ clean:
 	rm -rf build/
 
 release: build
-	python3 ../mpc-vst-plugins/tools/release_addin.py \
+	python3 ../../open-mpc/tools/release_addin.py \
 		--dir build --version $(VERSION) \
 		--repo $(REPO) --license MIT \
 		--depends "sample-draw-handler>=1.0.1" \
