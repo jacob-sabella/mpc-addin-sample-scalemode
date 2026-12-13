@@ -1,5 +1,9 @@
 # MPC Sample Scale Mode
 
+> **No longer supported.** Akai has added its own scale mode for 16 Levels to the
+> MPC Sample firmware, so this addin isn't needed any more. This repository is
+> archived and won't get updates. Use the built-in scale mode instead.
+
 An addin for the MPC Sample: **hold 16 Levels** to play its 16 slots in a scale,
 with a **SCALE page** on the screen to pick the scale, root and octave.
 
